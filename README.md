@@ -6,7 +6,7 @@ Outils open source pour la **création vidéo programmatique**, la **prospection
 
 ## Projets principaux
 
-### 1. [AB Motion Studio](https://github.com/berrabahabdelmalek-bit/ab-motion-studio) (`v0.1.0` · MIT)
+### 1. [AB Motion Studio](https://github.com/berrabahabdelmalek-bit/ab-motion-studio) (`v0.2.0` · MIT)
 Moteur de **motion design programmatique local et déterministe** (0 € d'abonnement) : **37 styles** répartis sur Python (`Pillow`/`NumPy`/`OpenCV`), HTML5/SVG et Three.js/GLSL, avec pont Playwright → FFmpeg, audio/beat-sync (`librosa`) et contrôle qualité automatisé.
 
 ![Aperçu AB Motion Studio](https://raw.githubusercontent.com/berrabahabdelmalek-bit/ab-motion-studio/main/docs/preview_styles.gif)
@@ -19,7 +19,7 @@ python -m unittest discover -s tests -p "test_unit_ci.py" -v
 
 ---
 
-### 2. [AB Prospect Radar](https://github.com/berrabahabdelmalek-bit/ab-prospect-radar) (`v0.1.1` · MIT)
+### 2. [AB Prospect Radar](https://github.com/berrabahabdelmalek-bit/ab-prospect-radar) (`v0.2.0` · MIT)
 Outil local de **prospection B2B géolocalisée** croisant l'API publique française **SIRENE** et **OpenStreetMap (Overpass)**, avec audit technique automatisé des sites web, carte Leaflet, vue tableau, Kanban et générateur de maquette PNG.
 
 ![Aperçu AB Prospect Radar](https://raw.githubusercontent.com/berrabahabdelmalek-bit/ab-prospect-radar/main/docs/preview_kanban.png)
